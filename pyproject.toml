@@ -28,7 +28,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "mypy>=1.0",
+    "mypy>=2.5.0",
     "pytest>=8.0",
     "ruff>=0.4",
 ]
